@@ -1,0 +1,33 @@
+{
+  "Records": [
+    {
+      "messageId": "12345678-1234-1234-1234-123456789012",
+      "receiptHandle": "AQEBzWwaftRI0KuVm4tP+/7q1rGgNqicHq...",
+      "body": "{\"CorrelationId\":\"550e8400-e29b-41d4-a716-446655440000\",\"IdempotencyKey\":\"cloud-etl-raw-123456789012-us-east-1#test-data.json#0123456789abcdef0123456789abcdef\",\"BucketName\":\"cloud-etl-raw-123456789012-us-east-1\",\"ObjectKey\":\"test-data.json\",\"ETag\":\"0123456789abcdef0123456789abcdef\",\"EventTime\":\"2024-01-15T10:30:00.000Z\",\"EventName\":\"ObjectCreated:Put\"}",
+      "attributes": {
+        "ApproximateReceiveCount": "1",
+        "SentTimestamp": "1545082649183",
+        "SenderId": "AIDAIENQZJOLO23YVJ4VO",
+        "ApproximateFirstReceiveTimestamp": "1545082649185"
+      },
+      "messageAttributes": {
+        "CorrelationId": {
+          "stringValue": "550e8400-e29b-41d4-a716-446655440000",
+          "stringListValues": [],
+          "binaryListValues": [],
+          "dataType": "String"
+        },
+        "IdempotencyKey": {
+          "stringValue": "cloud-etl-raw-123456789012-us-east-1#test-data.json#0123456789abcdef0123456789abcdef",
+          "stringListValues": [],
+          "binaryListValues": [],
+          "dataType": "String"
+        }
+      },
+      "md5OfBody": "e4e68fb7bd0e697a0ae8f1bb342846b3",
+      "eventSource": "aws:sqs",
+      "eventSourceARN": "arn:aws:sqs:us-east-1:123456789012:cloud-etl-transform-queue",
+      "awsRegion": "us-east-1"
+    }
+  ]
+}
